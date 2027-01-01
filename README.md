@@ -27,13 +27,13 @@ Long work fails in recognizable ways: re-reading the same file a third time, rea
 Via [`npx skills`](https://skills.sh/):
 
 ```bash
-npx skills add mikepeerawit/mikepeerawit-skills --all
+npx skills add mikepeerawit/claude-code-skills --all
 ```
 
 Or as a Claude Code plugin, typed inside Claude Code:
 
 ```
-/plugin marketplace add mikepeerawit/mikepeerawit-skills
+/plugin marketplace add mikepeerawit/claude-code-skills
 /plugin install mikepeerawit-skills
 ```
 
@@ -110,7 +110,7 @@ What it ships:
 Install, inside Claude Code, after `delegate` is set up:
 
 ```
-/plugin marketplace add mikepeerawit/mikepeerawit-skills
+/plugin marketplace add mikepeerawit/claude-code-skills
 /plugin install orchestrator@mikepeerawit-skills
 ```
 
