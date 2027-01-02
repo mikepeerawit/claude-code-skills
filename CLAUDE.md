@@ -1,8 +1,8 @@
-# mikepeerawit-skills
+# claude-code-skills
 
 ## Issues
 
-Issues live as GitHub issues in `mikepeerawit/mikepeerawit-skills`, managed with the `gh` CLI.
+Issues live as GitHub issues in `mikepeerawit/claude-code-skills`, managed with the `gh` CLI.
 
 ## Domain docs
 
